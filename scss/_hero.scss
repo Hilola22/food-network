@@ -1,0 +1,28 @@
+
+.hero{
+    &__wrapper{
+        display: flex;
+        align-items: center;
+        font-family: 'Rubik', sans-serif;
+    }
+    &__content{
+        width: 48%;
+        h1{
+            font-size: 48px;
+            font-family: 'Philosopher';
+        }
+        p{
+            margin: 42px 0 50px;
+            font-family: 'Roboto', sans-serif;
+        }
+    }
+    &__btns{
+        display: flex;
+        gap: 30px;
+    }
+    &__image{
+        max-width: 50%;
+        height: 100%;
+
+    }
+}
